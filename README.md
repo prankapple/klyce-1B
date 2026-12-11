@@ -253,4 +253,4 @@ The whole project uses about 60 GB of your 1 TB.
 
 ## License
 
-The scripts are MIT. Models you train are yours. Check the licenses of the datasets you use: FineWeb-Edu is ODC-By and smol-smoltalk is Apache-2.0.
+The scripts are Apache-2.0. Check the licenses of the datasets you use: FineWeb-Edu is ODC-By and smol-smoltalk is Apache-2.0.
