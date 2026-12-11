@@ -1,0 +1,17 @@
+# Install PyTorch FIRST (GTX 10xx / Pascal needs this exact build):
+#   pip install torch==2.14.0 --index-url https://download.pytorch.org/whl/cu126
+# then:
+#   pip install -r requirements.txt
+pretrain==0.3.0
+transformers>=5.0,<6
+tokenizers>=0.21
+datasets>=3.0
+huggingface_hub
+safetensors
+numpy
+tqdm
+psutil
+sentencepiece   # used by llama.cpp's GGUF converter
+protobuf
+# optional, only for `python chat.py --model something.gguf`:
+# llama-cpp-python
