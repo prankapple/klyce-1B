@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="docs/k-logo.png" width="200px">
+</div>
+
 # Klyce 1B
 
 Klyce is a 1.04-billion-parameter language model that you train from scratch on your own PC. It is built with the [`pretrain`](https://pypi.org/project/pretrain/) library and sized for this machine:
