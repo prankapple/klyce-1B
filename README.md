@@ -2,7 +2,7 @@
 
 Klyce is a 1.04-billion-parameter language model that you train from scratch on your own PC. It is built with the [`pretrain`](https://pypi.org/project/pretrain/) library and sized for this machine:
 
-| | |
+| Component| Specs |
 |---|---|
 | GPU | MSI GTX 1070 Ti, 8 GB (Pascal: no bf16, no tensor cores, no FlashAttention) |
 | RAM | 24 GB |
